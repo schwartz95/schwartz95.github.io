@@ -1,0 +1,22 @@
+---
+layout: page
+title: "Artifact One — Travlr Getaways"
+permalink: /artifact-one/
+---
+
+## Software Design and Engineering
+
+I originally built Travlr Getaways in CS 465 as a full-stack travel
+application. For my CS 499 capstone, I added a draft-and-publish
+workflow. Editors can create and revise trip listings, and publishers
+can approve drafts for the public catalog. The Express API enforces
+those permissions and filters public requests to show only published trips.
+
+## Verification
+
+I tested the workflow with separate editor and publisher accounts.
+I confirmed that a draft stayed out of the public catalog, appeared
+after publication, and disappeared again when an editor revised it.
+I also ran 17 API checks and eight Angular tests.
+
+[Download the Travlr artifact package](/CS499_Milestone_Two_Travlr_Artifact.zip)
