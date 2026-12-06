@@ -7,3 +7,4 @@ layout: home
 ## Capstone Artifacts
 
 - [Artifact One — Travlr Getaways](/artifact-one/)
+- [Artifact Two — Pirate Intelligent Agent](/artifact-two/)
