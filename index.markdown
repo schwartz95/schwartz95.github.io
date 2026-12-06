@@ -4,3 +4,6 @@
 
 layout: home
 ---
+## Capstone Artifacts
+
+- [Artifact One — Travlr Getaways](/artifact-one/)
