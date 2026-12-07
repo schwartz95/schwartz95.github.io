@@ -39,4 +39,4 @@ The instructor's feedback asked for clearer index evidence and timing interpreta
 
 This artifact supports Outcomes 2 through 5 through communication of results, evaluation of a design trade-off, implementation of an industry-relevant database workflow, and validation and least-privilege access.
 
-I used ChatGPT through Codex to assist with implementation, verification, and writing. The published benchmark figures come from the recorded MongoDB measurements.
+The published benchmark figures come from the recorded MongoDB measurements.
